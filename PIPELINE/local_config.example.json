@@ -1,0 +1,6 @@
+{
+  "_note": "Copy to PIPELINE/local_config.json only if tools are not on PATH. local_config.json stays git-ignored.",
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "blender_exe": ""
+}

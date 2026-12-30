@@ -1,0 +1,39 @@
+TITLE: Paano Nabubuhay ang Tricycle Driver sa ₱15 na Pamasahe?
+EPISODE: 001_Tricycle_15_Peso_Fare
+FORMAT: explainer (16:9, Route A)
+
+[MODE: explainer]
+[HOOK: ₱15 pamasahe vs ₱440 starting deficit bago pa makapag-uwi ng ₱1]
+[CLUE: lumang fare matrix + maliit na latang alkansya + siraing susi]
+[SIGNATURE: *put-put-put* ng makina + kalansing ng barya]
+[MATH: ₱200 boundary + ₱240 gas (4 L × ₱60) = ₱440 deficit; ₱819 gross - ₱440 - ₱99 = ₱280 net]
+[SOURCE: RA 7160 (LGU fare), RA 11314 (student), RA 9994 (senior), RA 7277 (PWD), ADB/GMA/PIA ranges]
+[CTA: tanong sa comments tungkol sa pamasahe sa lugar nila]
+
+Alas-singko y medya ng umaga. Malamig pa ang kalye, pero *put-put-put* na ang tunog ng tricycle ni Mang Berting sa kanto. Labinlimang piso lang ang minimum na pamasahe. *Clink!* Isang maliit na barya sa lata. Parang ang gaan pakinggan, 'di ba?
+
+Pero ito ang hindi nakikita ng karamihan. Bago pa siya magsakay ng kahit isang pasahero, may utang na siya agad sa araw na ito.
+
+Buksan natin ang maliit niyang notebook. Una, boundary sa may-ari ng tricycle — sabihin nating ₱200. Pangalawa, gasolina. Sa labindalawang oras na takbo at hinto sa trapik, madali nang maubos ang apat na litro. Kung ₱60 kada litro, iyon ay ₱240 agad.
+
+I-total natin: ₱200 plus ₱240 equals ₱440. Iyan ang starting deficit ni Mang Berting. Zero pa lang ang laman ng lata niya, pero ₱440 na ang kailangan niyang habulin bago pa siya makakita ng sarili niyang piso.
+
+Sa katunayan, iba ang tricycle sa jeepney. Sa ilalim ng Local Government Code o RA 7160, hindi LTFRB kundi ang mismong city o municipal council ang nagtatakda ng prangkisa at fare matrix. Kaya pwedeng magkaiba-iba ang pamasahe kada bayan — pero maraming LGU ang nagtatakda ng ₱15 minimum para sa unang kilometro o dalawa.
+
+Ngayon, i-divide natin ang ₱440 na deficit sa ₱15 na pamasahe. Halos tatlumpung regular na pasahero ang kailangan para lang mag-break-even. Tatlumpung *clink!* bago man lang siya magsimulang kumita para sa sarili.
+
+At hindi lahat ay ₱15 ang bayad. Mayroon ding 20 percent discount para sa mga estudyante sa ilalim ng RA 11314, sa senior citizens sa RA 9994, at sa PWDs sa RA 7277. Kaya ang ₱15 ay nagiging ₱12 na lang. Kung dalawampu ang regular at sampu ang may discount, ₱420 lang ang balik — kulang pa rin ng bente pesos para sa boundary at gas!
+
+Tingnan natin ang isang buong araw na biyahe ni Mang Berting bilang halimbawa. Pagkatapos ng labindalawang oras, nakakarga siya ng 38 regular na pasahero — ₱570 iyon. Dagdag mo pa ang 12 discounted passengers na tig-₱12 — ₱144. At tatlong special trips na tig-₱35 — ₱105.
+
+Ang gross collection niya sa maghapon? ₱819. Malaki na sa tingin, 'di ba?
+
+Pero ibawas agad natin ang ₱440 para sa boundary at gasolina. Matitira ay ₱379. Tapos may TODA terminal fee pa na ₱20, tabi para sa langis at gulong na ₱30, at isang simpleng tanghalian sa karinderya na ₱49 — ₱99 lahat.
+
+Ang tunay na maiuuwi ni Mang Berting sa pamilya? ₱280 lang.
+
+Halos kapareho ito ng karaniwang ulat sa balita at mga pag-aaral tuwing mataas ang presyo ng gasolina: maraming tricycle driver ang nag-uuwi na lang ng ₱150 hanggang ₱300 kada araw, kahit halos buong araw silang nakabilad sa araw o naaabutan ng ulan.
+
+Kaya sa susunod na bumaba ka at mag-abot ng ₱15 — o ₱12 dahil estudyante o senior — tandaan mo ang maliit na notebook. Ang isang *clink!* ay hindi lang bayad sa biyahe; isa iyon sa mga baryang naghahabol ng ₱440 bago pa maging hapunan.
+
+Sa lugar ninyo, magkano na ang minimum na pamasahe sa tricycle ngayon? I-comment mo sa baba — at i-subscribe kung gusto mo pa ng ganitong kuwentong may totoong kuwenta!
